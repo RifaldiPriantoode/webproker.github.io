@@ -1,0 +1,1914 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Depot Air Minum Nicky RO | Air RO Premium - Baubau</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <style>
+        :root {
+            --primary: #0ea5e9;
+            --primary-dark: #0284c7;
+            --primary-light: #38bdf8;
+            --secondary: #06b6d4;
+            --accent: #10b981;
+            --gold: #f59e0b;
+            --dark: #0f172a;
+            --light: #f8fafc;
+            --gradient-blue: linear-gradient(135deg, #0ea5e9 0%, #06b6d4 100%);
+            --gradient-gold: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+            --gradient-premium: linear-gradient(135deg, #0ea5e9 0%, #10b981 100%);
+            --gradient-dark: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            --shadow-sm: 0 2px 10px rgba(0,0,0,0.08);
+            --shadow-md: 0 5px 20px rgba(0,0,0,0.12);
+            --shadow-lg: 0 10px 40px rgba(0,0,0,0.15);
+            --shadow-xl: 0 15px 50px rgba(0,0,0,0.2);
+            --radius-sm: 8px;
+            --radius-md: 15px;
+            --radius-lg: 25px;
+            --radius-xl: 35px;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+            color: var(--dark);
+            overflow-x: hidden;
+            padding-top: 70px;
+            -webkit-tap-highlight-color: transparent;
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 800;
+        }
+        
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            border-radius: 5px;
+        }
+        
+        ::-webkit-scrollbar-thumb:hover {
+            background: linear-gradient(135deg, var(--primary-dark) 0%, var(--secondary) 100%);
+        }
+        
+        /* Navigation dengan Animasi */
+        .navbar-android {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            box-shadow: var(--shadow-sm);
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 9999;
+            padding: 0.8rem 0;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            transform: translateY(0);
+        }
+        
+        .navbar-android.hidden {
+            transform: translateY(-100%);
+        }
+        
+        .navbar-android.scrolled {
+            box-shadow: var(--shadow-md);
+            padding: 0.5rem 0;
+            background: rgba(255, 255, 255, 0.98);
+        }
+        
+        .navbar-brand-android {
+            font-weight: 900;
+            font-size: 1.4rem;
+            background: var(--gradient-premium);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: transform 0.3s ease;
+        }
+        
+        .navbar-brand-android:hover {
+            transform: scale(1.05);
+        }
+        
+        .nav-link-android {
+            color: var(--dark) !important;
+            font-weight: 600;
+            padding: 12px 20px !important;
+            border-radius: var(--radius-sm);
+            margin: 4px 5px;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .nav-link-android::before {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 3px;
+            background: var(--gradient-premium);
+            transition: width 0.3s ease;
+            border-radius: 3px;
+        }
+        
+        .nav-link-android:hover::before,
+        .nav-link-android.active::before {
+            width: 100%;
+        }
+        
+        .nav-link-android:hover,
+        .nav-link-android.active {
+            color: var(--primary) !important;
+            transform: translateY(-2px);
+        }
+        
+        .admin-btn {
+            background: var(--gradient-gold) !important;
+            color: white !important;
+            border: none !important;
+            padding: 10px 20px !important;
+            border-radius: 25px !important;
+            font-weight: 700 !important;
+            transition: all 0.3s ease !important;
+            box-shadow: 0 4px 15px rgba(245, 158, 11, 0.2) !important;
+        }
+        
+        .admin-btn:hover {
+            transform: translateY(-3px) !important;
+            box-shadow: 0 8px 25px rgba(245, 158, 11, 0.3) !important;
+        }
+        
+        /* Hero dengan Animasi */
+        .hero-android {
+            padding: 30px 0 40px;
+            background: linear-gradient(135deg, rgba(14, 165, 233, 0.95) 0%, rgba(6, 182, 212, 0.95) 100%);
+            color: white;
+            position: relative;
+            overflow: hidden;
+            margin-bottom: 20px;
+            border-radius: 0 0 30px 30px;
+        }
+        
+        .hero-android::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23ffffff' fill-opacity='0.05' fill-rule='evenodd'/%3E%3C/svg%3E");
+            animation: float 20s linear infinite;
+        }
+        
+        @keyframes float {
+            0% { transform: translateY(0) rotate(0deg); }
+            100% { transform: translateY(-100px) rotate(360deg); }
+        }
+        
+        .hero-title-android {
+            font-size: 1.8rem;
+            font-weight: 900;
+            line-height: 1.2;
+            margin-bottom: 1rem;
+            text-shadow: 0 2px 10px rgba(0,0,0,0.2);
+            animation: titleGlow 3s ease-in-out infinite alternate;
+        }
+        
+        @keyframes titleGlow {
+            from { text-shadow: 0 2px 10px rgba(0,0,0,0.2); }
+            to { text-shadow: 0 2px 20px rgba(255,255,255,0.3); }
+        }
+        
+        .hero-subtitle-android {
+            font-size: 1rem;
+            opacity: 0.95;
+            margin-bottom: 1.5rem;
+            line-height: 1.5;
+        }
+        
+        /* Buttons dengan Animasi */
+        .btn-android {
+            padding: 14px 24px;
+            border-radius: 15px;
+            font-weight: 700;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            border: none;
+            cursor: pointer;
+            font-size: 0.95rem;
+            min-height: 48px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .btn-android::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.3);
+            transform: translate(-50%, -50%);
+            transition: width 0.6s, height 0.6s;
+        }
+        
+        .btn-android:hover::before {
+            width: 300px;
+            height: 300px;
+        }
+        
+        .btn-android-primary {
+            background: var(--gradient-gold);
+            color: white;
+            box-shadow: 0 6px 20px rgba(245, 158, 11, 0.3);
+        }
+        
+        .btn-android-primary:hover {
+            transform: translateY(-3px) scale(1.05);
+            box-shadow: 0 10px 30px rgba(245, 158, 11, 0.4);
+        }
+        
+        .btn-android-secondary {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            color: white;
+            border: 2px solid rgba(255,255,255,0.3);
+        }
+        
+        .btn-android-secondary:hover {
+            transform: translateY(-3px) scale(1.05);
+            background: rgba(255, 255, 255, 0.25);
+        }
+        
+        /* Product Cards dengan Animasi */
+        .products-android {
+            padding: 60px 0;
+        }
+        
+        .product-card-android {
+            background: white;
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            margin-bottom: 30px;
+            border: 1px solid #f1f5f9;
+            height: 100%;
+            position: relative;
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeInUp 0.8s forwards;
+        }
+        
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .product-card-android:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: var(--shadow-xl);
+        }
+        
+        /* Product Image Styling untuk Android */
+        .product-image-container {
+            width: 100%;
+            height: 150px; /* Diperkecil untuk Android */
+            position: relative;
+            overflow: hidden;
+            border-radius: var(--radius-md) var(--radius-md) 0 0;
+            background: linear-gradient(135deg, var(--primary-light), var(--primary));
+        }
+
+        .product-real-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* Menjaga rasio gambar */
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            z-index: 1;
+        }
+
+        .product-card-android:hover .product-real-image {
+            transform: scale(1.05); /* Zoom yang lebih kecil */
+        }
+
+        .product-image-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, rgba(14, 165, 233, 0.7), rgba(6, 182, 212, 0.7));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 2rem; /* Diperkecil */
+            z-index: 2;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .product-card-android:hover .product-image-overlay {
+            opacity: 1;
+        }
+
+        .product-badge {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background: var(--gradient-gold);
+            color: white;
+            padding: 4px 8px;
+            border-radius: 15px;
+            font-size: 0.7rem;
+            font-weight: 700;
+            z-index: 3;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+        }
+        
+        .product-content-android {
+            padding: 20px; /* Diperkecil padding */
+            position: relative;
+            z-index: 1;
+        }
+        
+        .product-name-android {
+            font-size: 1.2rem; /* Diperkecil */
+            font-weight: 800;
+            margin-bottom: 8px;
+            color: var(--dark);
+            position: relative;
+            display: inline-block;
+        }
+        
+        .product-name-android::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 40px; /* Diperkecil */
+            height: 3px;
+            background: var(--gradient-premium);
+            border-radius: 3px;
+            transition: width 0.3s ease;
+        }
+        
+        .product-card-android:hover .product-name-android::after {
+            width: 70px; /* Diperkecil */
+        }
+        
+        .product-price-android {
+            font-size: 1.5rem; /* Diperkecil */
+            font-weight: 900;
+            color: var(--accent);
+            margin: 10px 0;
+            text-shadow: 0 2px 5px rgba(16, 185, 129, 0.1);
+        }
+        
+        .product-features-android {
+            list-style: none;
+            padding: 0;
+            margin: 10px 0;
+        }
+        
+        .product-features-android li {
+            margin-bottom: 6px; /* Diperkecil */
+            display: flex;
+            align-items: flex-start;
+            gap: 8px; /* Diperkecil */
+            color: #475569;
+            font-size: 0.85rem; /* Diperkecil */
+            transition: transform 0.3s ease;
+        }
+        
+        .product-features-android li:hover {
+            transform: translateX(5px);
+            color: var(--primary);
+        }
+        
+        .product-features-android i {
+            color: var(--accent);
+            margin-top: 2px;
+            transition: transform 0.3s ease;
+        }
+        
+        .product-features-android li:hover i {
+            transform: scale(1.2);
+        }
+        
+        /* Toast Notification */
+        .toast-container {
+            position: fixed;
+            top: 100px;
+            right: 20px;
+            z-index: 99999;
+        }
+        
+        .toast {
+            min-width: 250px; /* Diperkecil */
+            border-radius: 10px;
+            box-shadow: var(--shadow-xl);
+            border: none;
+        }
+        
+        /* Loading Spinner */
+        .spinner-border {
+            width: 1rem;
+            height: 1rem;
+            border-width: 0.15em;
+        }
+        
+        /* Features Grid */
+        .features-android {
+            padding: 40px 0; /* Diperkecil */
+            background: white;
+            border-radius: 30px;
+            margin: 20px 0;
+        }
+        
+        .feature-card-android {
+            background: var(--light);
+            padding: 20px; /* Diperkecil */
+            border-radius: var(--radius-md);
+            text-align: center;
+            margin-bottom: 20px;
+            border: 1px solid #f1f5f9;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        
+        .feature-card-android.animate {
+            animation: fadeInUp 0.8s forwards;
+        }
+        
+        .feature-card-android:hover {
+            transform: translateY(-8px) scale(1.03); /* Diperkecil */
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .feature-card-android::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px; /* Diperkecil */
+            background: var(--gradient-premium);
+            transform: scaleX(0);
+            transition: transform 0.3s ease;
+            transform-origin: left;
+        }
+        
+        .feature-card-android:hover::before {
+            transform: scaleX(1);
+        }
+        
+        .feature-icon-android {
+            width: 60px; /* Diperkecil */
+            height: 60px; /* Diperkecil */
+            background: var(--gradient-premium);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px; /* Diperkecil */
+            color: white;
+            font-size: 1.5rem; /* Diperkecil */
+            box-shadow: 0 8px 20px rgba(14, 165, 233, 0.2);
+            transition: all 0.3s ease;
+        }
+        
+        .feature-card-android:hover .feature-icon-android {
+            transform: rotateY(180deg) scale(1.05); /* Diperkecil */
+            box-shadow: 0 12px 25px rgba(14, 165, 233, 0.3);
+        }
+        
+        /* Contact Section */
+        .contact-android {
+            padding: 40px 0; /* Diperkecil */
+            background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+            border-radius: 30px;
+            margin: 20px 0;
+        }
+        
+        .contact-item-android {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px; /* Diperkecil */
+            margin-bottom: 20px; /* Diperkecil */
+            padding-bottom: 20px; /* Diperkecil */
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+            opacity: 0;
+            transform: translateX(-20px);
+        }
+        
+        .contact-item-android.animate {
+            animation: slideInRight 0.8s forwards;
+        }
+        
+        @keyframes slideInRight {
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        
+        .contact-item-android:hover {
+            transform: translateX(8px); /* Diperkecil */
+        }
+        
+        .contact-icon-android {
+            width: 50px; /* Diperkecil */
+            height: 50px; /* Diperkecil */
+            background: var(--gradient-premium);
+            border-radius: var(--radius-md);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.2rem; /* Diperkecil */
+            flex-shrink: 0;
+            transition: all 0.3s ease;
+        }
+        
+        .contact-item-android:hover .contact-icon-android {
+            transform: rotate(15deg) scale(1.05); /* Diperkecil */
+        }
+        
+        /* Premium Order Modal */
+        .order-modal {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.95);
+            backdrop-filter: blur(10px);
+            z-index: 99999;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 15px; /* Diperkecil */
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+        
+        .order-modal.show {
+            opacity: 1;
+            display: flex;
+            animation: modalFadeIn 0.4s ease;
+        }
+        
+        @keyframes modalFadeIn {
+            from {
+                opacity: 0;
+                backdrop-filter: blur(0);
+            }
+            to {
+                opacity: 1;
+                backdrop-filter: blur(10px);
+            }
+        }
+        
+        .order-modal-content {
+            background: linear-gradient(145deg, #ffffff 0%, #f8fafc 100%);
+            border-radius: 25px; /* Diperkecil */
+            width: 100%;
+            max-width: 450px; /* Diperkecil */
+            position: relative;
+            transform: translateY(50px);
+            transition: transform 0.4s ease;
+            overflow: hidden;
+            box-shadow: 0 20px 40px -12px rgba(0, 0, 0, 0.5);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .order-modal.show .order-modal-content {
+            transform: translateY(0);
+            animation: modalSlideUp 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        @keyframes modalSlideUp {
+            from {
+                transform: translateY(80px) scale(0.9); /* Diperkecil */
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0) scale(1);
+                opacity: 1;
+            }
+        }
+        
+        .modal-header-premium {
+            background: var(--gradient-premium);
+            padding: 25px; /* Diperkecil */
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .modal-header-premium::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 1px, transparent 1px);
+            background-size: 25px 25px; /* Diperkecil */
+            animation: floatPattern 20s linear infinite;
+            opacity: 0.2;
+        }
+        
+        @keyframes floatPattern {
+            0% { transform: rotate(0deg) translateY(0); }
+            100% { transform: rotate(360deg) translateY(25px); /* Diperkecil */ }
+        }
+        
+        .modal-header-premium h3 {
+            color: white;
+            font-size: 1.5rem; /* Diperkecil */
+            font-weight: 900;
+            margin-bottom: 5px;
+            position: relative;
+            z-index: 1;
+            text-shadow: 0 2px 10px rgba(0,0,0,0.2);
+        }
+        
+        .modal-header-premium p {
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 0.9rem; /* Diperkecil */
+            position: relative;
+            z-index: 1;
+        }
+        
+        .modal-close-premium {
+            position: absolute;
+            top: 15px; /* Diperkecil */
+            right: 15px; /* Diperkecil */
+            background: rgba(255, 255, 255, 0.2);
+            border: none;
+            width: 35px; /* Diperkecil */
+            height: 35px; /* Diperkecil */
+            border-radius: 50%;
+            color: white;
+            font-size: 1rem; /* Diperkecil */
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            backdrop-filter: blur(5px);
+            z-index: 2;
+        }
+        
+        .modal-close-premium:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: rotate(90deg);
+        }
+        
+        .modal-body-premium {
+            padding: 30px 25px; /* Diperkecil */
+        }
+        
+        .product-summary-premium {
+            background: linear-gradient(145deg, #ffffff 0%, #f1f5f9 100%);
+            border-radius: 20px; /* Diperkecil */
+            padding: 20px; /* Diperkecil */
+            margin-bottom: 25px; /* Diperkecil */
+            border: 1px solid rgba(14, 165, 233, 0.1);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .product-summary-premium::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px; /* Diperkecil */
+            background: var(--gradient-premium);
+        }
+        
+        .product-title-premium {
+            font-size: 1.2rem; /* Diperkecil */
+            font-weight: 800;
+            color: var(--dark);
+            margin-bottom: 12px; /* Diperkecil */
+            display: flex;
+            align-items: center;
+            gap: 8px; /* Diperkecil */
+        }
+        
+        .product-title-premium i {
+            color: var(--primary);
+            font-size: 1.1rem; /* Diperkecil */
+        }
+        
+        .price-display-premium {
+            display: flex;
+            align-items: baseline;
+            gap: 8px;
+            margin-bottom: 15px; /* Diperkecil */
+        }
+        
+        .price-amount-premium {
+            font-size: 2.2rem; /* Diperkecil */
+            font-weight: 900;
+            background: var(--gradient-premium);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            line-height: 1;
+        }
+        
+        .price-unit-premium {
+            font-size: 1rem; /* Diperkecil */
+            color: #64748b;
+            font-weight: 500;
+        }
+        
+        .quantity-selector-premium {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px; /* Diperkecil */
+            margin: 20px 0; /* Diperkecil */
+        }
+        
+        .quantity-btn-premium {
+            width: 45px; /* Diperkecil */
+            height: 45px; /* Diperkecil */
+            border-radius: 50%;
+            background: white;
+            color: var(--primary);
+            border: 2px solid var(--primary-light);
+            font-size: 1.3rem; /* Diperkecil */
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 12px rgba(14, 165, 233, 0.1);
+        }
+        
+        .quantity-btn-premium:hover {
+            background: var(--gradient-premium);
+            color: white;
+            border-color: transparent;
+            transform: scale(1.05); /* Diperkecil */
+            box-shadow: 0 6px 20px rgba(14, 165, 233, 0.2);
+        }
+        
+        .quantity-btn-premium:disabled {
+            opacity: 0.3;
+            cursor: not-allowed;
+            transform: none;
+        }
+        
+        .quantity-display-premium {
+            font-size: 1.8rem; /* Diperkecil */
+            font-weight: 800;
+            color: var(--dark);
+            min-width: 60px; /* Diperkecil */
+            text-align: center;
+            position: relative;
+        }
+        
+        .quantity-display-premium::before {
+            content: 'galon';
+            position: absolute;
+            bottom: -18px; /* Diperkecil */
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 0.75rem; /* Diperkecil */
+            color: #94a3b8;
+            font-weight: 500;
+        }
+        
+        .total-price-premium {
+            background: linear-gradient(145deg, #fef3c7 0%, #fde68a 100%);
+            border-radius: 15px; /* Diperkecil */
+            padding: 15px 20px; /* Diperkecil */
+            text-align: center;
+            margin-top: 15px; /* Diperkecil */
+            border: 2px solid rgba(245, 158, 11, 0.2);
+        }
+        
+        .total-label-premium {
+            font-size: 0.8rem; /* Diperkecil */
+            color: #92400e;
+            font-weight: 600;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .total-amount-premium {
+            font-size: 1.8rem; /* Diperkecil */
+            font-weight: 900;
+            color: #92400e;
+        }
+        
+        .form-group-premium {
+            margin-bottom: 20px; /* Diperkecil */
+            position: relative;
+        }
+        
+        .form-label-premium {
+            display: block;
+            margin-bottom: 8px; /* Diperkecil */
+            font-weight: 600;
+            color: var(--dark);
+            display: flex;
+            align-items: center;
+            gap: 8px; /* Diperkecil */
+            font-size: 0.95rem; /* Diperkecil */
+        }
+        
+        .form-label-premium i {
+            color: var(--primary);
+            font-size: 1rem; /* Diperkecil */
+            width: 20px; /* Diperkecil */
+        }
+        
+        .form-input-premium {
+            width: 100%;
+            padding: 15px 20px 15px 45px; /* Diperkecil */
+            border: 2px solid #e2e8f0;
+            border-radius: 15px; /* Diperkecil */
+            font-size: 0.95rem; /* Diperkecil */
+            font-family: 'Poppins', sans-serif;
+            transition: all 0.3s ease;
+            background: #f8fafc;
+            color: var(--dark);
+        }
+        
+        .form-input-premium:focus {
+            outline: none;
+            border-color: var(--primary);
+            background: white;
+            box-shadow: 0 0 0 4px rgba(14, 165, 233, 0.15); /* Diperkecil */
+            transform: translateY(-2px);
+        }
+        
+        .input-icon-premium {
+            position: absolute;
+            left: 20px; /* Diperkecil */
+            top: 50px; /* Diperkecil */
+            color: var(--primary);
+            font-size: 1.1rem; /* Diperkecil */
+            transition: all 0.3s ease;
+        }
+        
+        .form-input-premium:focus + .input-icon-premium {
+            color: var(--primary-dark);
+            transform: scale(1.1);
+        }
+        
+        textarea.form-input-premium {
+            min-height: 100px; /* Diperkecil */
+            resize: vertical;
+            padding-left: 20px; /* Diperkecil */
+        }
+        
+        .form-actions-premium {
+            margin-top: 30px; /* Diperkecil */
+            display: flex;
+            gap: 12px; /* Diperkecil */
+        }
+        
+        .form-actions-premium .btn-android {
+            flex: 1;
+            padding: 15px; /* Diperkecil */
+            font-size: 0.95rem; /* Diperkecil */
+            border-radius: 15px; /* Diperkecil */
+        }
+        
+        .delivery-info-premium {
+            background: linear-gradient(145deg, #f0f9ff 0%, #e0f2fe 100%);
+            border-radius: 15px; /* Diperkecil */
+            padding: 15px; /* Diperkecil */
+            margin-top: 25px; /* Diperkecil */
+            text-align: center;
+            border: 1px solid rgba(14, 165, 233, 0.1);
+        }
+        
+        .delivery-info-premium i {
+            font-size: 1.8rem; /* Diperkecil */
+            color: var(--primary);
+            margin-bottom: 8px; /* Diperkecil */
+        }
+        
+        .delivery-info-premium p {
+            color: #475569;
+            font-size: 0.85rem; /* Diperkecil */
+            margin-bottom: 0;
+        }
+        
+        /* Footer */
+        .footer-android {
+            background: var(--gradient-dark);
+            color: white;
+            padding: 40px 0 30px; /* Diperkecil */
+            margin-top: 40px; /* Diperkecil */
+            border-top-left-radius: 30px; /* Diperkecil */
+            border-top-right-radius: 30px; /* Diperkecil */
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .footer-android::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px; /* Diperkecil */
+            background: var(--gradient-premium);
+        }
+        
+        .footer-logo-android {
+            font-weight: 900;
+            font-size: 1.5rem; /* Diperkecil */
+            background: var(--gradient-premium);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 20px; /* Diperkecil */
+            display: flex;
+            align-items: center;
+            gap: 8px; /* Diperkecil */
+            transition: transform 0.3s ease;
+        }
+        
+        .footer-logo-android:hover {
+            transform: scale(1.05);
+        }
+        
+        .footer-android a {
+            transition: all 0.3s ease;
+            position: relative;
+            display: inline-block;
+        }
+        
+        .footer-android a:hover {
+            color: var(--primary-light) !important;
+            transform: translateX(5px);
+        }
+        
+        /* Responsive untuk Android */
+        @media (min-width: 768px) {
+            body {
+                padding-top: 80px;
+            }
+            
+            .hero-android {
+                padding: 80px 0 100px; /* Diperkecil */
+            }
+            
+            .hero-title-android {
+                font-size: 2rem; /* Diperkecil */
+            }
+            
+            .product-card-android {
+                margin-bottom: 25px; /* Diperkecil */
+            }
+            
+            .product-image-container {
+                height: 180px; /* Sedikit lebih besar di tablet */
+            }
+            
+            .order-modal-content {
+                max-width: 450px;
+            }
+        }
+        
+        @media (min-width: 992px) {
+            .hero-title-android {
+                font-size: 2.2rem; /* Diperkecil */
+            }
+            
+            .hero-android {
+                padding: 100px 0 120px; /* Diperkecil */
+            }
+            
+            .product-image-container {
+                height: 200px; /* Sedikit lebih besar di desktop */
+            }
+        }
+        
+        @media (max-width: 576px) {
+            body {
+                padding-top: 65px; /* Diperkecil */
+            }
+            
+            .navbar-android {
+                padding: 0.6rem 0; /* Diperkecil */
+            }
+            
+            .hero-android {
+                padding: 25px 0 35px; /* Diperkecil */
+            }
+            
+            .hero-title-android {
+                font-size: 1.5rem; /* Diperkecil */
+            }
+            
+            .hero-subtitle-android {
+                font-size: 0.9rem; /* Diperkecil */
+            }
+            
+            .product-image-container {
+                height: 140px; /* Diperkecil untuk mobile kecil */
+            }
+            
+            .product-content-android {
+                padding: 15px; /* Diperkecil */
+            }
+            
+            .product-name-android {
+                font-size: 1.1rem; /* Diperkecil */
+            }
+            
+            .product-price-android {
+                font-size: 1.4rem; /* Diperkecil */
+            }
+            
+            .product-features-android li {
+                font-size: 0.8rem; /* Diperkecil */
+            }
+            
+            .btn-android {
+                padding: 12px 18px; /* Diperkecil */
+                font-size: 0.9rem; /* Diperkecil */
+                min-height: 44px; /* Diperkecil */
+            }
+            
+            .modal-body-premium {
+                padding: 20px 15px; /* Diperkecil */
+            }
+            
+            .modal-header-premium {
+                padding: 20px 15px; /* Diperkecil */
+            }
+            
+            .price-amount-premium {
+                font-size: 1.8rem; /* Diperkecil */
+            }
+            
+            .quantity-btn-premium {
+                width: 40px; /* Diperkecil */
+                height: 40px; /* Diperkecil */
+                font-size: 1.2rem; /* Diperkecil */
+            }
+            
+            .quantity-display-premium {
+                font-size: 1.6rem; /* Diperkecil */
+            }
+            
+            .form-actions-premium {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-android">
+        <div class="container">
+            <a class="navbar-brand-android" href="/">
+                <i class="fas fa-tint"></i>
+                Nicky RO
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link-android active" href="#home">
+                            <i class="fas fa-home"></i> Beranda
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link-android" href="#produk">
+                            <i class="fas fa-shopping-cart"></i> Produk
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link-android" href="#keunggulan">
+                            <i class="fas fa-star"></i> Keunggulan
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link-android" href="#kontak">
+                            <i class="fas fa-phone"></i> Kontak
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link-android" href="/pesanan/verify">
+                            <i class="fas fa-clipboard-list"></i> Pesanan Saya
+                        </a>
+                    </li>
+                    <li class="nav-item ms-2">
+                        <a class="nav-link-android admin-btn" href="/admin/login">
+                            <i class="fas fa-user-cog"></i> Admin
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Toast Container -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- Hero Section -->
+    <section class="hero-android" id="home">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <h1 class="hero-title-android animate__animated animate__fadeInUp">
+                        Air Minum Premium<br>untuk Keluarga Sehat
+                    </h1>
+                    <p class="hero-subtitle-android animate__animated animate__fadeInUp">
+                        Depot Air Minum Nicky RO melayani Betoambari, Baubau sejak 2014 dengan teknologi Reverse Osmosis (RO) 7 tahap.
+                    </p>
+                    
+                    <div class="d-flex flex-column flex-md-row gap-3 animate__animated animate__fadeInUp">
+                        <a href="#produk" class="btn-android btn-android-primary">
+                            <i class="fas fa-shopping-cart"></i> Pesan Sekarang
+                        </a>
+                        <a href="tel:081234567890" class="btn-android btn-android-secondary">
+                            <i class="fas fa-phone"></i> Telepon
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-android" id="produk">
+        <div class="container">
+            <div class="text-center mb-4">
+                <h2 class="section-title-android">Produk Air Galon</h2>
+                <p class="text-muted">Pilih produk air minum berkualitas</p>
+            </div>
+            
+            <div class="row">
+                <!-- PRODUK 1: Air RO Standard -->
+                <div class="col-md-4 mb-3">
+                    <div class="product-card-android">
+                        <div class="product-image-container">
+                            <div class="product-badge">STANDARD</div>
+                            <img src="/assets/img/foto2.png" 
+                                 alt="Air RO Standard - Air minum reverse osmosis" 
+                                 class="product-real-image">
+                            <div class="product-image-overlay">
+                                <i class="fas fa-tint"></i>
+                            </div>
+                        </div>
+                        <div class="product-content-android">
+                            <h3 class="product-name-android">Air RO Standard</h3>
+                            <div class="product-price-android">Rp 7.500/galon</div>
+                            
+                            <ul class="product-features-android">
+                                <li>
+                                    <i class="fas fa-check"></i>
+                                    <span>Reverse Osmosis 7 tahap</span>
+                                </li>
+                                <li>
+                                    <i class="fas fa-check"></i>
+                                    <span>Galon food grade 18 liter</span>
+                                </li>
+                                <li>
+                                    <i class="fas fa-check"></i>
+                                    <span>Proses higienis & steril</span>
+                                </li>
+                                <li>
+                                    <i class="fas fa-check"></i>
+                                    <span>Pengantaran Langsung</span>
+                                </li>
+                            </ul>
+                            
+                            <button class="btn-android btn-android-primary w-100" onclick="openOrderModal('Air RO Standard', 4000)">
+                                <i class="fas fa-cart-plus"></i> Pesan Sekarang
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- PRODUK 2: Air RO Premium -->
+                <div class="col-md-4 mb-3">
+                    <div class="product-card-android">
+                        <div class="product-image-container">
+                            <div class="product-badge">PREMIUM</div>
+                            <img src="/assets/img/foto2.png" 
+                                 alt="Air RO Premium - Air mineral dengan tambahan mineral" 
+                                 class="product-real-image">
+                            <div class="product-image-overlay">
+                                <i class="fas fa-gem"></i>
+                            </div>
+                        </div>
+                        <div class="product-content-android">
+                            <h3 class="product-name-android">Air RO Premium</h3>
+                            <div class="product-price-android">Rp 9.000/galon</div>
+                            
+                            <ul class="product-features-android">
+                                <li>
+                                    <i class="fas fa-check"></i>
+                                    <span>Mineral alami tambahan</span>
+                                </li>
+                                <li>
+                                    <i class="fas fa-check"></i>
+                                    <span>pH seimbang untuk tubuh</span>
+                                </li>
+                                <li>
+                                    <i class="fas fa-check"></i>
+                                    <span>Rasa lebih segar</span>
+                                </li>
+                                <li>
+                                    <i class="fas fa-check"></i>
+                                    <span>Pengantaran Langsung</span>
+                                </li>
+                            </ul>
+                            
+                            <button class="btn-android btn-android-primary w-100" onclick="openOrderModal('Air RO Premium', 6000)">
+                                <i class="fas fa-cart-plus"></i> Pesan Sekarang
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- PRODUK 3: Paket Promo -->
+                <div class="col-md-4 mb-3">
+                    <div class="product-card-android">
+                        <div class="product-image-container">
+                            <div class="product-badge">PROMO</div>
+                            <img src="/assets/img/foto2.png" 
+                                 alt="Paket Promo - Harga spesial untuk pelanggan setia" 
+                                 class="product-real-image">
+                            <div class="product-image-overlay">
+                                <i class="fas fa-calendar-check"></i>
+                            </div>
+                        </div>
+                        <div class="product-content-android">
+                            <h3 class="product-name-android">Paket Promo</h3>
+                            <div class="product-price-android">Rp 10.000/galon</div>
+                            <small class="text-muted d-block mb-2">*Minimal pembelian dua galon</small>
+                            
+                            <ul class="product-features-android">
+                                <li>
+                                    <i class="fas fa-check"></i>
+                                    <span>Harga spesial pelanggan</span>
+                                </li>
+                                <li>
+                                    <i class="fas fa-check"></i>
+                                    <span>Prioritas pengantaran</span>
+                                </li>
+                                <li>
+                                    <i class="fas fa-check"></i>
+                                    <span>Free Pengantaran</span>
+                                </li>
+                            </ul>
+                            
+                            <button class="btn-android btn-android-primary w-100" onclick="openOrderModal('Paket Promo', 5000)">
+                                <i class="fas fa-cart-plus"></i> Pesan Sekarang
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-android" id="keunggulan">
+        <div class="container">
+            <div class="text-center mb-4">
+                <h2 class="section-title-android">Keunggulan Kami</h2>
+                <p class="text-muted">Mengapa memilih Nicky RO</p>
+            </div>
+            
+            <div class="row">
+                <div class="col-md-6 col-lg-4">
+                    <div class="feature-card-android animate">
+                        <div class="feature-icon-android">
+                            <i class="fas fa-filter"></i>
+                        </div>
+                        <h3>Teknologi RO 7 Tahap</h3>
+                        <p>Sistem Reverse Osmosis dengan 7 tahap penyaringan untuk air bersih dan sehat.</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="feature-card-android animate">
+                        <div class="feature-icon-android">
+                            <i class="fas fa-truck"></i>
+                        </div>
+                        <h3>Pengantaran Langsung</h3>
+                        <p>Pengantaran Khusus area Betoambari dengan minimum pesanan.</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="feature-card-android animate">
+                        <div class="feature-icon-android">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>Higienis & Steril</h3>
+                        <p>Proses pengisian dilakukan dengan alat steril dan prosedur higienis.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-android" id="kontak">
+        <div class="container">
+            <div class="text-center mb-4">
+                <h2 class="section-title-android">Hubungi Kami</h2>
+                <p class="text-muted">Kami siap melayani Anda</p>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="contact-item-android animate">
+                        <div class="contact-icon-android">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h4>Lokasi Depot</h4>
+                            <p>Jl. Melati No. 45, Kadolomoko<br>Betoambari, Baubau 93724</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item-android animate">
+                        <div class="contact-icon-android">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div>
+                            <h4>Jam Operasional</h4>
+                            <p>Senin-Jumat: 07.00 - 20.00 WITA<br>Sabtu-Minggu: 08.00 - 18.00 WITA</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item-android animate">
+                        <div class="contact-icon-android">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div>
+                            <h4>Kontak Kami</h4>
+                            <p>Telepon: (0402) 12345<br>WhatsApp: 0812-3456-7890</p>
+                        </div>
+                    </div>
+                    
+                    <div class="d-flex flex-column flex-md-row gap-3 mt-4">
+                        <a href="https://wa.me/6281234567890" target="_blank" class="btn-android btn-android-primary flex-grow-1">
+                            <i class="fab fa-whatsapp"></i> WhatsApp
+                        </a>
+                        <a href="tel:081234567890" class="btn-android btn-android-secondary flex-grow-1">
+                            <i class="fas fa-phone"></i> Telepon
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-android">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="footer-logo-android">
+                        <i class="fas fa-tint"></i>
+                        Nicky RO
+                    </div>
+                    <p class="text-light opacity-75 mb-3">
+                        Melayani kebutuhan air minum isi ulang dengan teknologi Reverse Osmosis terbaik di Betoambari, Baubau sejak 2014.
+                    </p>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="text-light opacity-75"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-light opacity-75"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-light opacity-75"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4">
+                    <h5 class="text-white mb-3">Menu</h5>
+                    <div class="d-flex flex-column gap-2">
+                        <a href="#home" class="text-light opacity-75 text-decoration-none">Beranda</a>
+                        <a href="#produk" class="text-light opacity-75 text-decoration-none">Produk</a>
+                        <a href="#keunggulan" class="text-light opacity-75 text-decoration-none">Keunggulan</a>
+                        <a href="#kontak" class="text-light opacity-75 text-decoration-none">Kontak</a>
+                        <a href="/pesanan/verify" class="text-light opacity-75 text-decoration-none">Pesanan Saya</a>
+                        <a href="/admin/login" class="text-light opacity-75 text-decoration-none">Admin Login</a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4">
+                    <h5 class="text-white mb-3">Kontak</h5>
+                    <div class="d-flex flex-column gap-2">
+                        <div class="text-light opacity-75">
+                            <i class="fas fa-phone me-2"></i> 0812-3456-7890
+                        </div>
+                        <div class="text-light opacity-75">
+                            <i class="fas fa-map-marker-alt me-2"></i> Jl. Melati No. 45, Baubau
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-4 pt-3 border-top border-light border-opacity-25">
+                <p class="text-light opacity-75 mb-0">
+                    &copy; 2023 Depot Air Minum Nicky RO. Berdiri sejak 2014.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Premium Order Modal -->
+    <div class="order-modal" id="orderModal">
+        <div class="order-modal-content">
+            <div class="modal-header-premium">
+                <button class="modal-close-premium" onclick="closeOrderModal()">
+                    <i class="fas fa-times"></i>
+                </button>
+                
+                <h3><i class="fas fa-shopping-cart me-2"></i> Pesan Air Galon</h3>
+                <p>Isi data pemesanan Anda</p>
+            </div>
+            
+            <div class="modal-body-premium">
+                <!-- Product Summary -->
+                <div class="product-summary-premium">
+                    <h4 class="product-title-premium" id="orderProductName">
+                        <i class="fas fa-tint"></i> Air RO Standard
+                    </h4>
+                    
+                    <div class="price-display-premium">
+                        <span class="price-amount-premium" id="orderProductPrice">4.000</span>
+                        <span class="price-unit-premium">/galon</span>
+                    </div>
+                    
+                    <!-- Quantity Selector -->
+                    <div class="quantity-selector-premium">
+                        <button class="quantity-btn-premium" onclick="changeQuantity(-1)" id="decreaseBtn">
+                            <i class="fas fa-minus"></i>
+                        </button>
+                        
+                        <div class="quantity-display-premium" id="quantityDisplay">1</div>
+                        
+                        <button class="quantity-btn-premium" onclick="changeQuantity(1)" id="increaseBtn">
+                            <i class="fas fa-plus"></i>
+                        </button>
+                    </div>
+                    
+                    <!-- Total Price -->
+                    <div class="total-price-premium">
+                        <div class="total-label-premium">Total Pembayaran</div>
+                        <div class="total-amount-premium" id="totalPrice">Rp 4.000</div>
+                    </div>
+                </div>
+                
+                <form id="orderForm" method="POST" action="/pesan">
+                    <input type="hidden" id="orderProduk" name="produk">
+                    <input type="hidden" id="orderJumlah" name="jumlah" value="1">
+                    
+                    <!-- Nama Pemesan -->
+                    <div class="form-group-premium">
+                        <label class="form-label-premium" for="nama">
+                            <i class="fas fa-user"></i> Nama Pemesan
+                        </label>
+                        <input type="text" id="nama" name="nama" class="form-input-premium" placeholder="Masukkan nama lengkap Anda" required>
+                        <i class="input-icon-premium fas fa-user"></i>
+                    </div>
+                    
+                    <!-- No. HP -->
+                    <div class="form-group-premium">
+                        <label class="form-label-premium" for="no_hp">
+                            <i class="fas fa-phone"></i> No. WhatsApp
+                        </label>
+                        <input type="tel" id="no_hp" name="no_hp" class="form-input-premium" placeholder="Contoh: 081234567890" required>
+                        <i class="input-icon-premium fas fa-phone"></i>
+                    </div>
+                    
+                    <!-- Alamat Pengiriman -->
+                    <div class="form-group-premium">
+                        <label class="form-label-premium" for="alamat">
+                            <i class="fas fa-map-marker-alt"></i> Alamat Pengiriman
+                        </label>
+                        <textarea id="alamat" name="alamat" class="form-input-premium" placeholder="Masukkan alamat lengkap untuk pengantaran" required></textarea>
+                    </div>
+                    
+                    <!-- Form Actions -->
+                    <div class="form-actions-premium">
+                        <button type="button" class="btn-android btn-android-secondary" onclick="closeOrderModal()">
+                            <i class="fas fa-times me-2"></i> Batal
+                        </button>
+                        <button type="submit" class="btn-android btn-android-primary" id="submitBtn">
+                            <i class="fas fa-paper-plane me-2"></i> Pesan Sekarang
+                        </button>
+                    </div>
+                    
+                    <!-- Delivery Info -->
+                    <div class="delivery-info-premium">
+                        <i class="fas fa-shipping-fast"></i>
+                        <p>
+                            <strong>Gratis Pengantaran</strong><br>
+                            Pesanan akan diantar dalam 1-2 jam kerja di area Baubau
+                        </p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Variables for order management
+        let currentOrder = {
+            product: 'Air RO Standard',
+            price: 4000,
+            quantity: 1,
+            total: 4000
+        };
+
+        // Show toast notification
+        function showToast(type, message) {
+            const toastContainer = document.getElementById('toastContainer');
+            const toastId = 'toast-' + Date.now();
+            
+            const toast = document.createElement('div');
+            toast.className = `toast align-items-center text-bg-${type === 'success' ? 'success' : 'danger'} border-0`;
+            toast.id = toastId;
+            
+            toast.innerHTML = `
+                <div class="d-flex">
+                    <div class="toast-body">
+                        <i class="fas fa-${type === 'success' ? 'check-circle' : 'exclamation-triangle'} me-2"></i>
+                        ${message}
+                    </div>
+                    <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>
+                </div>
+            `;
+            
+            toastContainer.appendChild(toast);
+            
+            const bsToast = new bootstrap.Toast(toast);
+            bsToast.show();
+            
+            toast.addEventListener('hidden.bs.toast', () => {
+                toast.remove();
+            });
+        }
+
+        // Order Modal Functions
+        function openOrderModal(productName, productPrice) {
+            currentOrder = {
+                product: productName,
+                price: productPrice,
+                quantity: 1,
+                total: productPrice
+            };
+            
+            updateOrderDisplay();
+            
+            const modal = document.getElementById('orderModal');
+            modal.classList.add('show');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeOrderModal() {
+            const modal = document.getElementById('orderModal');
+            modal.classList.remove('show');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Close modal when clicking outside
+        document.getElementById('orderModal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeOrderModal();
+            }
+        });
+
+        // Change quantity function
+        function changeQuantity(change) {
+            let newQuantity = currentOrder.quantity + change;
+            
+            // Minimum 1 galon
+            if (newQuantity < 1) newQuantity = 1;
+            
+            // Maximum 50 galon (for practicality)
+            if (newQuantity > 50) newQuantity = 50;
+            
+            currentOrder.quantity = newQuantity;
+            currentOrder.total = currentOrder.price * newQuantity;
+            
+            updateOrderDisplay();
+        }
+
+        // Update order display
+        function updateOrderDisplay() {
+            // Update product info
+            document.getElementById('orderProductName').innerHTML = 
+                `<i class="fas fa-tint"></i> ${currentOrder.product}`;
+            
+            document.getElementById('orderProductPrice').textContent = 
+                currentOrder.price.toLocaleString('id-ID');
+            
+            document.getElementById('quantityDisplay').textContent = currentOrder.quantity;
+            
+            // Update total price
+            document.getElementById('totalPrice').textContent = 
+                `Rp ${currentOrder.total.toLocaleString('id-ID')}`;
+            
+            // Update form hidden inputs
+            document.getElementById('orderProduk').value = currentOrder.product;
+            document.getElementById('orderJumlah').value = currentOrder.quantity;
+            
+            // Update button states
+            document.getElementById('decreaseBtn').disabled = currentOrder.quantity <= 1;
+            document.getElementById('increaseBtn').disabled = currentOrder.quantity >= 50;
+        }
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 70,
+                        behavior: 'smooth'
+                    });
+                    
+                    // Close mobile navbar if open
+                    const navbarCollapse = document.querySelector('.navbar-collapse');
+                    if (navbarCollapse && navbarCollapse.classList.contains('show')) {
+                        navbarCollapse.classList.remove('show');
+                    }
+                }
+            });
+        });
+
+        // Animate elements on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate');
+                }
+            });
+        }, observerOptions);
+
+        // Observe feature cards
+        document.querySelectorAll('.feature-card-android').forEach(card => {
+            observer.observe(card);
+        });
+
+        // Observe contact items
+        document.querySelectorAll('.contact-item-android').forEach(item => {
+            observer.observe(item);
+        });
+
+        // Order form submission validation
+        document.getElementById('orderForm').addEventListener('submit', async function(e) {
+            e.preventDefault();
+            
+            // Get form values
+            const nama = document.getElementById('nama').value.trim();
+            const no_hp = document.getElementById('no_hp').value.trim();
+            const alamat = document.getElementById('alamat').value.trim();
+            
+            // Format nomor HP sesuai dengan fungsi formatNomorHP di Go
+            let formattedNoHP = no_hp.replace(/\D/g, '');
+            if (formattedNoHP.startsWith('0')) {
+                formattedNoHP = '0' + formattedNoHP.substring(1); // Biarkan 0 di depan
+            }
+            
+            // Validation
+            let isValid = true;
+            let errorMessage = '';
+            
+            if (!nama) {
+                isValid = false;
+                errorMessage = 'Nama pemesan harus diisi';
+            } else if (!formattedNoHP) {
+                isValid = false;
+                errorMessage = 'Nomor WhatsApp harus diisi';
+            } else if (formattedNoHP.length < 10 || formattedNoHP.length > 15) {
+                isValid = false;
+                errorMessage = 'Nomor WhatsApp harus 10-15 digit';
+            } else if (!alamat) {
+                isValid = false;
+                errorMessage = 'Alamat pengiriman harus diisi';
+            } else if (alamat.length < 10) {
+                isValid = false;
+                errorMessage = 'Alamat terlalu pendek, mohon lengkapi alamat';
+            }
+            
+            if (!isValid) {
+                showToast('error', errorMessage);
+                return;
+            }
+            
+            // Show loading state
+            const submitBtn = document.getElementById('submitBtn');
+            const originalText = submitBtn.innerHTML;
+            submitBtn.innerHTML = '<span class="spinner-border spinner-border-sm me-2"></span> Mengirim...';
+            submitBtn.disabled = true;
+            
+            // Set formatted phone number
+            document.getElementById('no_hp').value = formattedNoHP;
+            
+            try {
+                // Submit form via AJAX
+                const formData = new FormData(this);
+                const response = await fetch('/pesan', {
+                    method: 'POST',
+                    body: new URLSearchParams(formData)
+                });
+                
+                if (response.ok || response.status === 303) {
+                    showToast('success', `Pesanan ${currentOrder.product} berhasil dikirim!`);
+                    
+                    // Reset form and close modal
+                    this.reset();
+                    closeOrderModal();
+                    
+                    // Reset order state
+                    currentOrder = {
+                        product: 'Air RO Standard',
+                        price: 4000,
+                        quantity: 1,
+                        total: 4000
+                    };
+                    
+                    // Redirect to verification page after 1.5 seconds
+                    setTimeout(() => {
+                        window.location.href = '/pesanan/verify';
+                    }, 1500);
+                } else {
+                    const errorText = await response.text();
+                    showToast('error', 'Gagal mengirim pesanan: ' + errorText);
+                    submitBtn.innerHTML = originalText;
+                    submitBtn.disabled = false;
+                }
+            } catch (error) {
+                showToast('error', 'Terjadi kesalahan: ' + error.message);
+                submitBtn.innerHTML = originalText;
+                submitBtn.disabled = false;
+            }
+        });
+
+        // Auto-format phone number input (realtime feedback)
+        document.getElementById('no_hp').addEventListener('input', function(e) {
+            let value = e.target.value.replace(/\D/g, '');
+            e.target.value = value;
+        });
+
+        // Initialize animations on load
+        window.addEventListener('load', function() {
+            // Animate feature cards with delay
+            document.querySelectorAll('.feature-card-android').forEach((card, index) => {
+                card.style.animationDelay = `${index * 0.2}s`;
+            });
+            
+            // Animate contact items with delay
+            document.querySelectorAll('.contact-item-android').forEach((item, index) => {
+                item.style.animationDelay = `${index * 0.2}s`;
+            });
+            
+            // Check for URL parameters for success/error messages
+            const urlParams = new URLSearchParams(window.location.search);
+            const success = urlParams.get('success');
+            const error = urlParams.get('error');
+            
+            if (success) {
+                showToast('success', decodeURIComponent(success));
+            }
+            
+            if (error) {
+                showToast('error', decodeURIComponent(error));
+            }
+        });
+
+        // Navbar Hide/Show on Scroll
+        let lastScrollTop = 0;
+        const navbar = document.querySelector('.navbar-android');
+        
+        window.addEventListener('scroll', function() {
+            const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+            
+            if (scrollTop > lastScrollTop && scrollTop > 100) {
+                // Scroll Down
+                navbar.classList.add('hidden');
+            } else {
+                // Scroll Up
+                navbar.classList.remove('hidden');
+            }
+            
+            if (scrollTop > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+            
+            lastScrollTop = scrollTop;
+        });
+
+        // Add hover effect to product cards
+        document.querySelectorAll('.product-card-android').forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-8px) scale(1.02)';
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0) scale(1)';
+            });
+        });
+
+        // Product selection animation
+        document.querySelectorAll('.product-card-android button').forEach(button => {
+            button.addEventListener('click', function() {
+                // Add click animation
+                this.style.transform = 'scale(0.95)';
+                setTimeout(() => {
+                    this.style.transform = '';
+                }, 200);
+            });
+        });
+
+        // Add keyboard support for modal
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                closeOrderModal();
+            }
+            
+            // Keyboard shortcuts for quantity
+            if (document.getElementById('orderModal').classList.contains('show')) {
+                if (e.key === '+') {
+                    changeQuantity(1);
+                } else if (e.key === '-') {
+                    changeQuantity(-1);
+                }
+            }
+        });
+    </script>
+</body>
+</html>
